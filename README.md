@@ -77,6 +77,8 @@ Full details: [`docs/reproducing.md`](docs/reproducing.md).
 | [docs/faq.md](docs/faq.md) | FAQ and limitations |
 
 ## 📝 Citation
+
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 See [`CITATION.cff`](CITATION.cff).
 
 ## ⚖️ Licence
